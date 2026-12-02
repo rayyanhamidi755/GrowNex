@@ -495,204 +495,25 @@ textarea {
 
 
 /* =========================================================
-   5. DASHBOARD
+   5. HERO ILLUSTRATION
    ========================================================= */
 
 .hero-visual {
     min-width: 0;
-}
-
-.dashboard {
-    position: relative;
-
-    border: 1px solid rgba(11, 15, 42, 0.12);
-
-    border-radius: 25px;
-
-    background:
-        linear-gradient(
-            145deg,
-            #F5F7FC,
-            #FFFFFF
-        );
-
-    padding: 20px;
-
-    box-shadow:
-        0 35px 90px rgba(11, 15, 42, 0.18);
-
-    backdrop-filter: blur(16px);
-
-    transform:
-        perspective(1200px)
-        rotateY(-5deg)
-        rotateX(2deg);
-}
-
-.dash-top {
     display: flex;
-
-    justify-content: space-between;
     align-items: center;
-
-    font-size: 10px;
-
-    color: #6F7588;
+    justify-content: center;
 }
 
-.live-dot {
-    width: 7px;
-    height: 7px;
-
-    background: #54D58A;
-
-    border-radius: 50%;
-
-    display: inline-block;
-
-    margin-right: 7px;
-
-    box-shadow:
-        0 0 14px #54D58A;
-}
-
-.period {
-    border: 1px solid rgba(11, 15, 42, 0.10);
-
-    padding: 7px 10px;
-
-    border-radius: 8px;
-
-    color: #5D6375;
-}
-
-.dash-main {
-    background: #101431;
-
-    margin-top: 15px;
-
-    border-radius: 16px;
-
-    padding: 20px;
-}
-
-.metric span,
-.dash-cards span {
-    font-size: 10px;
-
-    color: #858CA7;
-}
-
-.metric strong {
+.hero-illustration {
     display: block;
-
-    font:
-        700 31px Sora;
-
-    color: #FFFFFF;
-
-    margin: 5px 0;
-}
-
-.metric small,
-.dash-cards small {
-    font-size: 9px;
-
-    color: #6FD69A;
-}
-
-.chart {
-    height: 160px;
-
-    position: relative;
-
-    margin: 12px 0;
-}
-
-.chart-bars {
-    height: 100%;
-
-    display: flex;
-
-    align-items: end;
-
-    gap: 7px;
-
-    opacity: 0.65;
-}
-
-.chart-bars i {
-    flex: 1;
-
-    border-radius: 4px 4px 0 0;
-
-    background:
-        linear-gradient(
-            #FFB020,
-            #FF8A00
-        );
-
-    display: block;
-}
-
-.chart-line {
-    position: absolute;
-
-    inset: 20% 0 0;
-
-    background:
-        linear-gradient(
-            135deg,
-            transparent 0 8%,
-            rgba(255,255,255,.9) 9% 10%,
-            transparent 11% 19%,
-            rgba(255,255,255,.9) 20% 21%,
-            transparent 22% 31%,
-            rgba(255,255,255,.9) 32% 33%,
-            transparent 34% 45%,
-            rgba(255,255,255,.9) 46% 47%,
-            transparent 48% 60%,
-            rgba(255,255,255,.9) 61% 62%,
-            transparent 63% 75%,
-            rgba(255,255,255,.9) 76% 77%,
-            transparent 78%
-        );
-
-    opacity: 0.5;
-}
-
-.dash-cards {
-    display: grid;
-
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap: 8px;
-}
-
-.dash-cards > div {
-    background: #171B3C;
-
-    border: 1px solid rgba(255,255,255,.06);
-
-    padding: 12px;
-
-    border-radius: 11px;
-}
-
-.dash-cards b {
-    display: block;
-
-    font:
-        600 19px Sora;
-
-    margin: 3px 0;
-
-    color: #FFFFFF;
-}
-
-.dash-cards small {
-    color: #8F95AB;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+    border-radius: 28px;
+    box-shadow: 0 28px 72px rgba(17, 21, 47, 0.12);
 }
 
 
@@ -3020,22 +2841,7 @@ textarea {
     .hero-actions .btn {
         width: auto;
     }
-
-    .dashboard {
-        transform: none;
-
-        padding: 12px;
-    }
-
-    .dash-main {
-        padding: 15px;
-    }
-
-    .chart {
-        height: 130px;
-    }
-
-    .hero-trust {
+.hero-trust {
         display: block;
 
         padding:
@@ -3477,16 +3283,7 @@ textarea {
     .hero h1 {
         font-size: 37px;
     }
-
-    .dashboard {
-        border-radius: 18px;
-    }
-
-    .dash-cards b {
-        font-size: 15px;
-    }
-
-    .section {
+.section {
         padding: 65px 0;
     }
 
@@ -3496,6 +3293,22 @@ textarea {
 
     .industry-grid div {
         padding: 14px;
+    }
+}
+
+
+/* Keep the business-growth illustration balanced on smaller screens. */
+@media (max-width: 1024px) {
+    .hero-illustration {
+        border-radius: 22px;
+        box-shadow: 0 20px 48px rgba(17, 21, 47, 0.10);
+    }
+}
+
+@media (max-width: 520px) {
+    .hero-illustration {
+        border-radius: 18px;
+        box-shadow: 0 14px 34px rgba(17, 21, 47, 0.09);
     }
 }
 
