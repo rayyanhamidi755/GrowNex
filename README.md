@@ -1,203 +1,119 @@
-# GrowNex — Digital Growth + AI Solutions
+<p align="center">
+  <img src="assets/upscalar-wordmark.png" alt="UpScalar — Digital Growth + AI Solutions" width="560">
+</p>
 
-**Building smarter digital experiences. Driving measurable growth.**
+<h1 align="center">UpScalar — Digital Growth + AI Solutions</h1>
 
-GrowNex is a digital growth and technology agency focused on helping businesses strengthen their online presence, acquire customers, streamline operations and scale through modern software and AI solutions.
+<p align="center"><strong>Build smarter. Automate better. Grow further.</strong></p>
 
-This repository contains the official GrowNex agency website, built using HTML, CSS and JavaScript and deployed through Netlify.
+UpScalar helps businesses build websites, custom software and AI-powered solutions. We create practical digital products and systems that help teams work smarter, improve customer experiences and scale with technology.
 
----
-
-## About GrowNex
-
-We bring together digital strategy, creative execution, web development and artificial intelligence to help businesses grow.
-
-Our approach combines business understanding, modern technology and practical execution to deliver solutions aligned with real business goals.
-
-## Our Services
-
-### Digital Growth & Marketing
-- Search Engine Optimization (SEO)
-- Performance Marketing
-- Social Media Marketing
-- Content & Video Production
-- Conversion Rate Optimization (CRO)
-
-### Web & Software Development
-- Business Website Development
-- Custom Web Applications
-- Database Systems
-- Digital Solutions
-
-### AI Solutions
-- AI Automation
-- Chatbot Development
-- AI Content & Creative
-- Data Analysis
-- Computer Vision Models
-
-### Branding & Creative
-- Brand Identity
-- Visual Design
-- Creative Strategy
+This repository contains the official UpScalar website, built with HTML, CSS and JavaScript and deployed through Netlify.
 
 ---
+
+## Services
+
+- **Web Development:** Business websites, landing pages and custom web applications.
+- **Custom Software:** Software systems, database design and business-specific digital tools.
+- **AI Automation:** Workflow automation, AI assistants and chatbot development.
+- **Data & Analytics:** Data analysis, dashboards and business insights.
+- **Computer Vision:** Image and video analysis, detection and visual quality workflows.
+- **Digital Growth:** SEO, performance marketing, conversion optimization and related growth services.
 
 ## Website Features
 
-- Modern, responsive agency website.
-- Clean and consistent GrowNex branding.
-- Dedicated service and industry sections.
-- Portfolio and project showcase.
-- Team introduction section.
-- Contact and free-audit request form.
-- Interactive navigation and UI elements.
-- Netlify Forms integration.
-- Mobile, tablet and desktop support.
+- Responsive layouts for desktop, tablet and mobile.
+- UpScalar brand identity and logo assets.
+- Services, industries, work, team, insights and contact sections.
+- Mobile navigation and interactive page elements.
+- Free-audit request form integrated with Netlify Forms.
+- SEO-oriented page title, description, semantic content and social-sharing metadata.
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| HTML5 | Website structure |
-| CSS3 | Styling, layouts and responsiveness |
-| JavaScript | Interactions and functionality |
-| Netlify | Hosting and deployment |
-| Git & GitHub | Version control and source management |
+| HTML5 | Page structure and semantic content |
+| CSS3 | Styling, responsive layouts and animations |
+| JavaScript | Navigation, interactions and UI behavior |
+| Netlify | Static hosting and form handling |
+| Git & GitHub | Version control and continuous deployment |
 
-No backend server or build framework is required.
-
----
+No frontend framework, build command or backend server is required for the static website.
 
 ## Project Structure
 
 ```text
-GrowNex/
-│
+UpScalar-Website/
 ├── index.html
 ├── styles.css
 ├── script.js
 ├── netlify.toml
 ├── README.md
-│
 └── assets/
-    └── Glossy Orange Orbit N Logo.png
+    ├── upscalar-symbol.png
+    ├── upscalar-wordmark.png
+    ├── upscalar-favicon.png
+    ├── upscalar-social-card.jpg
+    └── upscalar-business-growth-illustration.webp
 ```
 
 ## Run Locally
 
-### Prerequisites
-- Visual Studio Code or another code editor.
-- Python installed, or the Live Server VS Code extension.
-
 ### Option 1: Python
 
-Clone your repository and navigate to the project directory.
-
-Start the local development server:
+From the project directory, run:
 
 ```bash
 python -m http.server 8080
 ```
 
-Open your browser:
-
-```text
-http://localhost:8080
-```
+Then open <http://localhost:8080>.
 
 ### Option 2: VS Code Live Server
 
 1. Open the project folder in VS Code.
 2. Install the Live Server extension.
 3. Open `index.html`.
-4. Right-click and select **Open with Live Server**.
+4. Right-click and choose **Open with Live Server**.
 
----
+## Deploy to Netlify
 
-## Deployment
+The included `netlify.toml` sets the project root (`.`) as the publish directory. No build command is required.
 
-The website is configured for deployment on **Netlify**.
+For Git-based deployment:
 
-### Deploy using GitHub
+1. Push the project to your GitHub repository.
+2. Connect that repository to the existing Netlify site.
+3. Set the production branch to `main`.
+4. Leave the build command and base directory empty.
+5. Set the publish directory to `.`.
 
-1. Push the project to a GitHub repository.
-2. Sign in to Netlify.
-3. Select **Add new project → Import an existing project**.
-4. Connect your GitHub account.
-5. Select the GrowNex repository.
-6. Configure the deployment:
-
-| Setting | Value |
-|---|---|
-| Build command | Leave empty |
-| Publish directory | `.` |
-| Framework | None |
- 
-7. Deploy the website.
-
-The included `netlify.toml` already specifies the project root as the publish directory.
-
-Once connected, Netlify automatically deploys new changes whenever you push updates to the configured production branch.
-
----
+After the repository is connected, pushing commits to the production branch triggers an automatic Netlify deployment.
 
 ## Free Audit Form
 
-The website includes a free-audit request form integrated with Netlify Forms.
-
-**Form name:** `growth-audit`
-
-The form collects:
-- Name
-- Email
-- Phone
-- Website
-- Budget
-- Required service
-- Business requirements
-
-After deployment, check the **Forms** section in your Netlify dashboard to confirm form detection and view submissions.
-
----
+The website uses Netlify Forms with the form name `growth-audit`. After deployment, open the Netlify dashboard and check **Forms** to confirm that the form has been detected and to view submissions.
 
 ## Brand Assets
 
-The official GrowNex logo is maintained at:
+- `assets/upscalar-symbol.png` — UpScalar symbol used in the footer.
+- `assets/upscalar-wordmark.png` — Full horizontal UpScalar logo lockup.
+- `assets/upscalar-favicon.png` — Browser and home-screen icon.
+- `assets/upscalar-social-card.jpg` — Open Graph and social preview image.
 
-```text
-assets/Glossy Orange Orbit N Logo.png
-```
-
-Keep the existing filename and directory structure when modifying or deploying the website.
-
----
+Keep these filenames and paths unchanged unless the corresponding references in `index.html` are updated as well.
 
 ## Contributing
 
-This repository maintains the official GrowNex website.
-
-For updates or improvements:
-
-1. Fork or clone the repository.
-2. Create a separate branch for your changes.
-3. Make and test your modifications.
-4. Submit a pull request for review.
-
-Please preserve the existing website structure, branding and functionality when making changes.
-
----
+This repository maintains the official UpScalar website. Before submitting changes, test the page locally and preserve existing section anchors, responsive behavior, accessibility and working form functionality.
 
 ## License
 
-No open-source license has currently been assigned to this repository. All rights are reserved by GrowNex unless otherwise stated.
+No open-source license has been assigned. All rights are reserved by UpScalar unless otherwise stated.
 
 ---
 
-**GrowNex — Digital Growth + AI Solutions**
-
-*Strategy. Technology. Growth.*
-
-Website: [Add your official website URL]
-
----
+**UpScalar — Digital Growth + AI Solutions**  
+*Build smarter. Automate better. Grow further.*

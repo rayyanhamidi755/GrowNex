@@ -1,5 +1,5 @@
 /* =========================================================
-   GROWNEX — MASTER STYLESHEET
+   UPSCALAR — MASTER STYLESHEET
    ========================================================= */
 
 /* =========================================================
@@ -111,73 +111,41 @@ textarea {
 .brand-lockup {
     display: inline-flex;
     align-items: center;
-
     gap: 13px;
     height: 52px;
-
     text-decoration: none;
 }
 
 .brand-mark {
     display: block !important;
-
     width: 42px !important;
     height: 42px !important;
-
     min-width: 42px !important;
     max-width: 42px !important;
     min-height: 42px !important;
     max-height: 42px !important;
-
     flex: 0 0 42px !important;
-
     object-fit: contain !important;
     object-position: center !important;
-
     margin: 0 !important;
     padding: 0 !important;
+    border-radius: 8px;
 }
 
 .brand-word {
     display: block;
-
     color: var(--navy) !important;
-
     font-family: Sora, sans-serif;
-
     font-size: 22px;
     font-weight: 700;
-
     line-height: 1;
     letter-spacing: -0.035em;
-
     white-space: nowrap;
-
     position: relative;
-
-    padding: 2px 0 5px;
 }
 
-/* Orange accent under wordmark */
-
-.brand-word::after {
-    content: "";
-
-    position: absolute;
-
-    left: 0;
-    bottom: 0;
-
-    width: 42%;
-    height: 2px;
-
-    border-radius: 99px;
-
-    background: linear-gradient(
-        90deg,
-        var(--orange),
-        var(--amber)
-    );
+.brand-word-accent {
+    color: var(--orange);
 }
 
 
@@ -2239,69 +2207,39 @@ textarea {
 
 .footer-logo-lockup {
     display: inline-flex;
-
     align-items: center;
-
     gap: 13px;
-
     margin-bottom: 18px;
 }
 
 .footer-logo-mark {
     display: block !important;
-
     width: 52px !important;
     height: 52px !important;
-
     min-width: 52px !important;
     max-width: 52px !important;
     min-height: 52px !important;
     max-height: 52px !important;
-
     flex: 0 0 52px !important;
-
     object-fit: contain !important;
+    background: #ffffff;
+    border-radius: 10px;
 }
 
-.footer-logo-lockup span {
+.footer-logo-lockup .footer-wordmark {
     color: #FFFFFF;
-
     font-family: Sora, sans-serif;
-
     font-size: 27px;
-
     font-weight: 700;
-
-    letter-spacing: .17em;
-
+    letter-spacing: -0.035em;
     line-height: 1;
-
     white-space: nowrap;
-
     position: relative;
-
-    padding-bottom: 5px;
+    padding-bottom: 2px;
 }
 
-.footer-logo-lockup span::after {
-    content: "";
-
-    position: absolute;
-
-    left: 0;
-    bottom: 0;
-
-    width: 42%;
-    height: 2px;
-
-    border-radius: 99px;
-
-    background:
-        linear-gradient(
-            90deg,
-            var(--orange),
-            var(--amber)
-        );
+.footer-logo-lockup .footer-word-accent {
+    color: var(--orange);
 }
 
 .footer-brand p {
@@ -2694,20 +2632,16 @@ textarea {
 
     .brand-lockup {
         gap: 9px;
-
         height: 42px;
     }
 
     .brand-mark {
         width: 34px !important;
         height: 34px !important;
-
         min-width: 34px !important;
         max-width: 34px !important;
-
         min-height: 34px !important;
         max-height: 34px !important;
-
         flex-basis: 34px !important;
     }
 
@@ -3113,17 +3047,14 @@ textarea {
     .footer-logo-mark {
         width: 44px !important;
         height: 44px !important;
-
         min-width: 44px !important;
         max-width: 44px !important;
-
         min-height: 44px !important;
         max-height: 44px !important;
-
         flex-basis: 44px !important;
     }
 
-    .footer-logo-lockup span {
+    .footer-logo-lockup .footer-wordmark {
         font-size: 24px;
     }
 
@@ -3252,10 +3183,6 @@ textarea {
             1fr 1fr;
     }
 
-    .brand-word {
-        font-size: 15px;
-    }
-
     .footer-links {
         grid-template-columns: 1fr;
     }
@@ -3343,18 +3270,11 @@ textarea {
    33. IMPORTANT LOGO SAFETY
    ========================================================= */
 
-/* The supplied GrowNex mark is used only in the navbar and footer. */
-
-.hero img[src*="Glossy"],
-.hero-visual img[src*="Glossy"] {
-    display: none !important;
-}
+/* The supplied UpScalar brand assets are used in the navbar and footer. */
 
 /*
-   Prevent the logo from accidentally becoming
-   a huge hero image.
+   Keep the UpScalar brand assets contained within their lockups.
 */
-
 .brand-mark,
 .footer-logo-mark {
     object-fit: contain !important;
